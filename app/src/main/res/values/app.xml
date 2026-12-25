@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">静刷</string>
+    <string name="module_desc">隐藏抖音短视频的评论入口。请只勾选抖音，在静刷中启用 LSPosed 模式。</string>
+    <string name="service_desc">仅接收抖音的界面事件，读取当前窗口的控件来识别评论面板，并在识别后尝试关闭或返回一次。不保存评论内容，不联网。</string>
+    <string-array name="scope"><item>com.ss.android.ugc.aweme</item></string-array>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#006D61</item>
+        <item name="android:windowBackground">#F2F6F5</item>
+        <item name="android:statusBarColor">#F2F6F5</item>
+        <item name="android:navigationBarColor">#F2F6F5</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>
