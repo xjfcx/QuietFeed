@@ -1,5 +1,7 @@
 # 静刷 QuietFeed
 
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](LICENSE)
+
 静刷 1.0 用于减少刷抖音短视频时的评论干扰。一个 APK 提供两种模式，首次安装默认关闭。
 
 | 运行方式 | 使用条件 | 实际效果 |
@@ -49,3 +51,11 @@
 也可用 Android Studio 打开根目录。Gradle 配置使用 JDK 17、Gradle 8.13、AGP 8.13.2、Kotlin 2.2.21 和 compileSdk 36，未附 Gradle Wrapper。`api-stubs` 仅用于编译，运行时接口由 LSPosed 提供。
 
 测试脚本覆盖识别规则、遍历和防重复操作等逻辑。实际效果仍需在目标设备和抖音版本上验证。版本 1.0 沿用 0.6.0 的屏蔽逻辑。
+
+## 许可证
+
+静刷的原创代码和文档采用 [MIT + No Capture License（MITNC-1.1）](LICENSE)。本项目公开源码，采用的许可证未获 OSI 开源认证。
+
+除许可证第 2 节列明的排除对象外，使用者可按条款使用、修改、分发和商用。复制或分发时，请保留版权声明、完整许可证、SPDX 标识及相关署名。具体条件以 [LICENSE](LICENSE) 原文为准。
+
+Kotlin 标准库等第三方组件沿用各自的许可和版权声明，详见 [第三方声明](app/src/main/assets/)。
